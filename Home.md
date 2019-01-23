@@ -2,7 +2,11 @@ Welcome to the AnimationAnteatersSite wiki!
 
 This wiki is intended for the reference of future or substitute Animation Anteater webmasters. I will document how I created, customized, and maintained the club website here.
 
-# Before You Start
+## Introduction
+
+AnimationAnteaters.com is a Github project page because they are easy to update, simple to maintain, and completely free. 
+
+## Before You Start
 
 [How to set up Github][1]
 
