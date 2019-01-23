@@ -18,9 +18,9 @@ Now throughout the website files, images just need to be specified like this:
 
 This is the end of the direct link on Imgur. The template finds the image by plugging this to the end of the urlimg link you specified in _config.yml.
 
-## Imgur image sizes
+## Gallery Thumbnails
 
-Imgur has a thumbnail version of images at directlinkb.jpg. Explore image sizes below the direct links, and see how the direct links change. Usually, a letter or two (like b for big square), is added to the end. 
+To use a gallery you need a thumbnail and a big image. Upload the big image to Imgur. Imgur has a thumbnail version of images at directlinkb.jpg. Explore image sizes below the direct links, and see how the direct links change. Usually, a letter or two (like b for big square), is added to the end. 
 
 We use this in _includes/gallery like so:
 
