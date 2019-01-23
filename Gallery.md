@@ -22,7 +22,7 @@ This is the end of the direct link on Imgur. The template finds the image by plu
 
 Imgur has a thumbnail version of images at directlinkb.jpg. Explore image sizes below the direct links, and see how the direct links change. Usually, a letter or two (like b for big square), is added to the end. 
 
-We take advantage of this in _includes/gallery like so:
+We use this in _includes/gallery like so:
 
 > {% capture thumb_url %}{{split_url[0]}}b.{{split_url[1]}}{% endcapture %}
 
